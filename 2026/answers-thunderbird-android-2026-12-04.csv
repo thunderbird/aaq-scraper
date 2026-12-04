@@ -1,1 +1,2 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1866544,1621753,2026-12-04T21:41:32.736206Z,2026-12-04T21:41:32.736215Z,"<p>No¹, There's no desktop version of Thunderbird that runs on an android phone. </p><p>¹ Some advanced users have managed to get full Debian Linux + Termux running on their phones, opening possibilities to run normal Linux GUI applications. This is outside the scope of support here. </p>",platform34,False,0,0
