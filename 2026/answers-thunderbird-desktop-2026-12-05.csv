@@ -1,3 +1,4 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1866580,1621824,2026-12-05T05:46:07.294330Z,2026-12-05T05:46:07.294342Z,"<p>Yes, there is, with the use of Thunderbird's Message Filters feature. This article talks about what they are and how to use them: </p><p><a href=""https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters"" rel=""nofollow"">https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters</a> </p>",rednoise,False,0,0
 1866623,1621855,2026-12-05T12:15:51.239945Z,2026-12-05T12:15:51.239952Z,<p>Se non ricordi la password devi chiedere a Poste </p>,'@next,False,0,0
+1866631,1621854,2026-12-05T13:41:49.317733Z,2026-12-05T13:41:49.317738Z,"<p>Welche Thunderbird Version benutzt du? Passiert das bei jeder Suche, gleichgültig ob du nach Betreff, Datum, Inhalt, ... usw suchst? Ist der Ordner, in dem du suchst, sehr groß (im GB Bereich)? Funktioniert die ""globale"" Suche? </p>",Mapenzi,False,0,0
