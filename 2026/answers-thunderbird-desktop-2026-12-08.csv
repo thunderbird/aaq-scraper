@@ -1,2 +1,3 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1867225,1622268,2026-12-08T03:33:46.634273Z,2026-12-08T03:33:46.634283Z,"<p>Sorry, forgot to mention 2 of the received emails came within 10 minutes, the other 3 took well over an hour even when manually fetching them. </p>",TheNightowl,False,0,0
+1867251,1622288,2026-12-08T08:53:44.870328Z,2026-12-08T08:53:44.870338Z,"<p>Try TB Menu Bar &gt; View &gt; Headers &gt; Normal. </p><p>(Most don't see the top [Menu bar](<a href=""https://i.imgur.com/OTvCzJ6.png"" rel=""nofollow"">https://i.imgur.com/OTvCzJ6.png</a>), as it's hidden by default. If you don't see it, press the ALT key. To make the menu bar always visible, press ALT + V, then T, then M.) </p>",siffemoz,False,0,0
