@@ -1,1 +1,3 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1867536,1622479,2026-12-09T10:41:56.559403Z,2026-12-09T10:41:56.559420Z,<p>Configuring the app to show archive instead of delete is already possible. Navigate to settings &gt; general settings &gt; display &gt; visible message actions. Tick the Archive option. </p>,platform34,False,1,0
+1867542,1622479,2026-12-09T10:59:16.285299Z,2026-12-09T10:59:16.285310Z,"<p>Of course, I should have known. Thanks! </p>",BoD2,False,0,0
