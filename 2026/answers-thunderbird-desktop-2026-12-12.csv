@@ -1,2 +1,5 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1868202,1623015,2026-12-12T05:36:28.764625Z,2026-12-12T05:36:28.764645Z,"<p>- Are you saying you send email OK, but not receive? </p><p>- Who is your email provider? </p><p>- What version of Thunderbird? </p><p>- Please quote all error messages you see, precisely and in full, or post screen shots of them. </p><p>- Please post your email settings or post screen shots of them. An easy way to do this is to go to &lt;Help | Troubleshooting Information&gt;, scroll down to ""Mail and News Accounts"" and copy and paste just that section here. </p>",rednoise,False,0,0
+1868215,1623027,2026-12-12T08:36:58.879369Z,2026-12-12T08:36:58.879376Z,"<p>On that top menu, click View &gt; Toolbars &gt; Composition Toolbar. </p>",siffemoz,False,0,0
+1868220,1623027,2026-12-12T08:46:21.225901Z,2026-12-12T08:46:21.225908Z,"<p>Hi Ed,,thanks for your attemptbut no compostion toolbar  see attachment Darryl </p>",dasmit,False,0,0
+1868222,1623027,2026-12-12T08:49:37.146548Z,2026-12-12T08:49:37.146554Z,<p>It's the View menu on the <em>compose</em> page. </p>,siffemoz,False,0,0
