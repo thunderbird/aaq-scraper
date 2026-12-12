@@ -1,0 +1,2 @@
+id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1868208,1623030,2026-12-12T07:31:24.354178Z,2026-12-12T07:31:24.354186Z,"<p>Do other mail clients work with your email account? For example, you can try it with FairEmail. </p><p>If it works, you can compare the settings (incoming sever) to Thunderbird, and make the corrections if any. </p>",wxie2016,False,0,0
