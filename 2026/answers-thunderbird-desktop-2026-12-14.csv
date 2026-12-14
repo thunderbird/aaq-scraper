@@ -15,3 +15,9 @@ id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1868617,1623386,2026-12-14T15:54:54.181313Z,2026-12-14T15:54:54.181323Z,<p>just click that folder </p>,davidsk,False,0,0
 1868619,1623386,2026-12-14T16:00:05.597195Z,2026-12-14T16:00:05.597201Z,"<p>OK. Now I have done that and selected ""from"" for the sub folder. But that does not affect anything... The system does not ask from who or something the like... </p>",kim34,False,0,0
 1868623,1623386,2026-12-14T16:06:21.147078Z,2026-12-14T16:06:21.147083Z,<p>try also ticking ascending or descending  well. </p>,davidsk,False,0,0
+1868624,1623386,2026-12-14T16:08:04.955980Z,2026-12-14T16:08:04.955989Z,<p>That I had already done. But it seems that I have now set a rule for an empty folder... </p>,kim34,False,0,0
+1868626,1623386,2026-12-14T16:09:24.242051Z,2026-12-14T16:09:24.242058Z,<p>the menu works on the folder you selected. </p>,davidsk,False,0,0
+1868628,1623386,2026-12-14T16:11:55.628276Z,2026-12-14T16:11:55.628288Z,<p>Sorry. I give up. It does not work. </p>,kim34,False,0,0
+1868629,1623386,2026-12-14T16:13:06.440853Z,2026-12-14T16:13:06.440859Z,<p>That is what I want:  </p><p>I need to sort certain mails in my inbox in Thunderbird by sender in a subfolder. I have created the subfolder. But I am unable to create a rule that automatic sorts the mails from this sender in this new subfolder - both new mails and old mail that I have already recieved. </p><p>We are not talking about creating this rule. We are talking about sorting mails in a folder in a certain way </p>,kim34,False,0,0
+1868634,1623386,2026-12-14T16:21:54.630409Z,2026-12-14T16:21:54.630415Z,"<p>I have no idea what you are doing, I can click a folder and then, while that folder is selected, click the view.sort by menu option. </p>",davidsk,False,0,0
+1868640,1623386,2026-12-14T16:33:33.395383Z,2026-12-14T16:33:33.395392Z,<p>OK! Thank your for your time :) </p>,kim34,False,0,0
