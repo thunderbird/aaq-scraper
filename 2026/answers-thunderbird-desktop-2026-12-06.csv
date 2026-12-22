@@ -41,3 +41,4 @@ id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1870259,1622060,2026-12-22T17:02:51.942335Z,2026-12-22T17:02:51.942346Z,"<p>And, Yahoo servers for Comcast email, which you will end up using if you are not already,  has their own problems. </p>",wsmwk,False,0,0
 1870261,1622060,2026-12-22T17:06:33.890370Z,2026-12-22T17:06:33.890382Z,<p>yes i do have com cast  mail attached to Thunderbird as of now i  do not  see it as yahoo mail right now thank you  for the info </p>,mdm54,False,0,0
 1870263,1622060,2026-12-22T17:08:43.320579Z,2026-12-22T17:08:43.320592Z,<p>You won't see it as Yahoo.  Comcast traffic gets automatically routed through Yahoo servers. </p>,wsmwk,False,0,0
+1870267,1622060,2026-12-22T18:08:57.841916Z,2026-12-22T18:08:57.841923Z,<p>let me understand  you are saying  ill not see it in yahoo email   i will still  see it in Thunderbird am  i understnding this correctly? </p>,mdm54,False,0,0
