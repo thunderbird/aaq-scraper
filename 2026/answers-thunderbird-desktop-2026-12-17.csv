@@ -79,3 +79,4 @@ id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1870094,1623967,2026-12-21T19:35:34.571468Z,2026-12-21T19:35:34.571480Z,<p>Turning off the VPN kind of solving the problem. Is there a way to use VPN without creating this problem? </p>,gale2000,False,0,0
 1870098,1623967,2026-12-21T19:46:23.199377Z,2026-12-21T19:46:23.199383Z,"<p>Interesting find! We should more often think of VPNs as troublemakers. I'm using the Mozilla VPN, but only temporarily, and have never seen an interaction with Thunderbird. </p>",Mapenzi,False,0,0
 1870167,1623884,2026-12-22T05:12:17.858767Z,2026-12-22T05:12:17.858780Z,"<p>Hola Lo que puede adjuntar es link, podría ser un link de un archivo almacenado en la nube. </p><p>Saludos </p>",pcp04,False,0,0
+1870336,1623967,2026-12-23T01:05:40.735852Z,2026-12-23T01:05:40.735860Z,<p>Sorry but the problem returned </p>,gale2000,False,0,0
