@@ -1,1 +1,2 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1870886,1625322,2026-12-27T05:59:08.227971Z,2026-12-27T05:59:08.227979Z,<p>Just reinstall the software.  Perhaps consider getting a supported operating system.  While Thunderbird works on windows 10 I feel these sorts of error will become more common the further Windows 10 is out of support and the more aggressive antivirus products become trying to protect something that gets no security patches. </p>,MattAuSupport,False,0,0
