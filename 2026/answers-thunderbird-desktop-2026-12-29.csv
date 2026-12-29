@@ -1,3 +1,4 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1871168,1625622,2026-12-29T01:21:14.282212Z,2026-12-29T01:21:14.282227Z,<p>I am able to see emails by logging on directly to comcast but not through TBird </p>,joe_the_mole,False,0,0
 1871252,1625631,2026-12-29T08:39:40.047549Z,2026-12-29T08:39:40.047561Z,"<p>The TB app doesn't know if you've donated, and TB staff - if they keep such a list - can't determine who's using the app. </p>",siffemoz,False,0,0
+1871258,1625662,2026-12-29T10:26:27.490006Z,2026-12-29T10:26:27.490013Z,"<p>Please clarify the issue, as Thunderbird allows an account to have a default signature, and also optional signatures that can be manually selected. Thank you. </p>",davidsk,False,0,1
