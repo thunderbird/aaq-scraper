@@ -1,2 +1,5 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1871908,1626186,2027-01-02T00:58:36.367510Z,2027-01-02T00:58:36.367518Z,<p>There is a setting for changing this: </p><p>account settings - copies and folders - place a copy in: - you can uncheck this - you will still have copies from your mail server. </p>,wxie2016,False,0,0
+1871909,1626183,2027-01-02T01:02:37.821299Z,2027-01-02T01:02:37.821308Z,<p>It is not a good idea to put email addresses here. </p><p>I don't have problems to send emails to multiple addresses. Maybe you just put too many addresses there so you can try with less bccs. </p>,wxie2016,False,0,0
+1871910,1626186,2027-01-02T01:04:57.835827Z,2027-01-02T01:04:57.835836Z,<p>Thank you. That worked! Happy new year. </p>,pdfero,False,0,0
+1871912,1626186,2027-01-02T01:07:16.981843Z,2027-01-02T01:07:16.981851Z,<p>Glad to know. </p><p>Happy New Year. </p>,wxie2016,False,0,0
