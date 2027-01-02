@@ -1,0 +1,2 @@
+id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1871905,1626182,2027-01-02T00:49:47.639157Z,2027-01-02T00:49:47.639168Z,"<p>It's already fixed in the code and scheduled for inclusion in the TB v28 release. <a href=""https://github.com/thunderbird/thunderbird-android/pull/12162"" rel=""nofollow"">https://github.com/thunderbird/thunderbird-android/pull/12162</a> </p>",platform34,False,0,0

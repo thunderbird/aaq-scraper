@@ -1,0 +1,2 @@
+id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
+1871908,1626186,2027-01-02T00:58:36.367510Z,2027-01-02T00:58:36.367518Z,<p>There is a setting for changing this: </p><p>account settings - copies and folders - place a copy in: - you can uncheck this - you will still have copies from your mail server. </p>,wxie2016,False,0,0
